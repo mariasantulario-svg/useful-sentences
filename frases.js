@@ -17,9 +17,10 @@
 const STARS = "Written in the Stars: Your Professional Year";
 const FRIGHT = "Nine to Fright: Jobs and Tools on Screen";
 const HOWDONE = "Show Me How It's Done";
+const XMAS = "The Christmas Party Files";
 
 // Orden de los temas en el filtro de arriba
-const TOPICS = ["Horoscopes", "Personality traits", "Social media", "Stereotypes", "Teamwork", "Job interviews", "Tools on screen", "Jobs on screen", "Products and safety", "Work processes"];
+const TOPICS = ["Horoscopes", "Personality traits", "Social media", "Stereotypes", "Teamwork", "Job interviews", "Tools on screen", "Jobs on screen", "Products and safety", "Work processes", "Christmas at work"];
 
 // Orden de las funciones en el filtro "Useful for..."
 const FUNCTIONS = [
@@ -83,7 +84,11 @@ const FUNCTIONS = [
   "Asking about a process",
   "Checking that you understand",
   "Stopping a mistake",
-  "Accepting a correction"
+  "Accepting a correction",
+  "Talking about Christmas at work",
+  "Understanding the news",
+  "Commenting on the news",
+  "Telling your own story",
 ];
 
 const SENTENCES = [
@@ -547,4 +552,140 @@ const SENTENCES = [
   { en: "That way we avoid mistakes.", lesson: HOWDONE, fn: "Explaining a process", topics: ["Work processes"], block: "howdone-6" },
   { en: "It depends on the job.", lesson: HOWDONE, fn: "Explaining a process", topics: ["Work processes"], block: "howdone-6" },
   // --- fin Show Me How It's Done ---
+  // --- The Christmas Party Files (3 dic 2026) ---
+  // xmas-vocab
+  { en: "the Christmas do", lesson: XMAS, fn: "Talking about Christmas at work", topics: ["Christmas at work"], block: "xmas-vocab" },
+  { en: "the holiday party", lesson: XMAS, fn: "Talking about Christmas at work", topics: ["Christmas at work"], block: "xmas-vocab" },
+  { en: "the staff Christmas party", lesson: XMAS, fn: "Talking about Christmas at work", topics: ["Christmas at work"], block: "xmas-vocab" },
+  { en: "Christmas lunch, Christmas dinner", lesson: XMAS, fn: "Talking about Christmas at work", topics: ["Christmas at work"], block: "xmas-vocab" },
+  { en: "Secret Santa", lesson: XMAS, fn: "Talking about Christmas at work", topics: ["Christmas at work"], block: "xmas-vocab" },
+  { en: "to draw names", lesson: XMAS, fn: "Talking about Christmas at work", topics: ["Christmas at work"], block: "xmas-vocab" },
+  { en: "a spending limit", lesson: XMAS, fn: "Talking about Christmas at work", topics: ["Christmas at work"], block: "xmas-vocab" },
+  { en: "a Christmas bonus", lesson: XMAS, fn: "Talking about Christmas at work", topics: ["Christmas at work"], block: "xmas-vocab" },
+  { en: "a Christmas hamper", lesson: XMAS, fn: "Talking about Christmas at work", topics: ["Christmas at work"], block: "xmas-vocab" },
+  { en: "a Christmas jumper", lesson: XMAS, fn: "Talking about Christmas at work", topics: ["Christmas at work"], block: "xmas-vocab" },
+  { en: "the festive spirit", lesson: XMAS, fn: "Talking about Christmas at work", topics: ["Christmas at work"], block: "xmas-vocab" },
+  { en: "the Christmas break", lesson: XMAS, fn: "Talking about Christmas at work", topics: ["Christmas at work"], block: "xmas-vocab" },
+  // xmas-words
+  { en: "off sick", lesson: XMAS, fn: "Understanding the news", topics: ["Christmas at work"], block: "xmas-words" },
+  { en: "a health report", lesson: XMAS, fn: "Understanding the news", topics: ["Christmas at work"], block: "xmas-words" },
+  { en: "insensitive", lesson: XMAS, fn: "Understanding the news", topics: ["Christmas at work"], block: "xmas-words" },
+  { en: "to take somebody to court", lesson: XMAS, fn: "Understanding the news", topics: ["Christmas at work"], block: "xmas-words" },
+  { en: "far too many", lesson: XMAS, fn: "Understanding the news", topics: ["Christmas at work"], block: "xmas-words" },
+  { en: "fully dressed", lesson: XMAS, fn: "Understanding the news", topics: ["Christmas at work"], block: "xmas-words" },
+  { en: "a fight", lesson: XMAS, fn: "Understanding the news", topics: ["Christmas at work"], block: "xmas-words" },
+  { en: "fault", lesson: XMAS, fn: "Understanding the news", topics: ["Christmas at work"], block: "xmas-words" },
+  { en: "a photo booth", lesson: XMAS, fn: "Understanding the news", topics: ["Christmas at work"], block: "xmas-words" },
+  { en: "to kneel down (knelt)", lesson: XMAS, fn: "Understanding the news", topics: ["Christmas at work"], block: "xmas-words" },
+  { en: "a hostage", lesson: XMAS, fn: "Understanding the news", topics: ["Christmas at work"], block: "xmas-words" },
+  { en: "gossip", lesson: XMAS, fn: "Understanding the news", topics: ["Christmas at work"], block: "xmas-words" },
+  { en: "a punch", lesson: XMAS, fn: "Understanding the news", topics: ["Christmas at work"], block: "xmas-words" },
+  { en: "to fire somebody", lesson: XMAS, fn: "Understanding the news", topics: ["Christmas at work"], block: "xmas-words" },
+  { en: "self-defence", lesson: XMAS, fn: "Understanding the news", topics: ["Christmas at work"], block: "xmas-words" },
+  { en: "connected to work", lesson: XMAS, fn: "Understanding the news", topics: ["Christmas at work"], block: "xmas-words" },
+  { en: "to promise", lesson: XMAS, fn: "Understanding the news", topics: ["Christmas at work"], block: "xmas-words" },
+  { en: "a pay rise (UK), a raise (US)", lesson: XMAS, fn: "Understanding the news", topics: ["Christmas at work"], block: "xmas-words" },
+  { en: "in due course", lesson: XMAS, fn: "Understanding the news", topics: ["Christmas at work"], block: "xmas-words" },
+  { en: "vague", lesson: XMAS, fn: "Understanding the news", topics: ["Christmas at work"], block: "xmas-words" },
+  { en: "rude", lesson: XMAS, fn: "Understanding the news", topics: ["Christmas at work"], block: "xmas-words" },
+  { en: "a mug", lesson: XMAS, fn: "Understanding the news", topics: ["Christmas at work"], block: "xmas-words" },
+  { en: "to quit", lesson: XMAS, fn: "Understanding the news", topics: ["Christmas at work"], block: "xmas-words" },
+  { en: "booze", lesson: XMAS, fn: "Understanding the news", topics: ["Christmas at work"], block: "xmas-words" },
+  { en: "a free bar", lesson: XMAS, fn: "Understanding the news", topics: ["Christmas at work"], block: "xmas-words" },
+  { en: "crazy golf", lesson: XMAS, fn: "Understanding the news", topics: ["Christmas at work"], block: "xmas-words" },
+  { en: "to demand", lesson: XMAS, fn: "Understanding the news", topics: ["Christmas at work"], block: "xmas-words" },
+  { en: "an accounting company", lesson: XMAS, fn: "Understanding the news", topics: ["Christmas at work"], block: "xmas-words" },
+  { en: "a partner", lesson: XMAS, fn: "Understanding the news", topics: ["Christmas at work"], block: "xmas-words" },
+  { en: "to report to the police", lesson: XMAS, fn: "Understanding the news", topics: ["Christmas at work"], block: "xmas-words" },
+  { en: "to book a table", lesson: XMAS, fn: "Understanding the news", topics: ["Christmas at work"], block: "xmas-words" },
+  // xmas-1
+  { en: "In my opinion, you should invite everyone. People can say no, but they need to feel welcome.", lesson: XMAS, fn: "Giving your opinion", topics: ["Christmas at work"], block: "xmas-1" },
+  { en: "I don't agree. If someone hates parties, an invitation only puts pressure on them.", lesson: XMAS, fn: "Giving your opinion", topics: ["Christmas at work"], block: "xmas-1" },
+  { en: "To be honest, I never go to the Christmas do. I'd rather have a Christmas bonus.", lesson: XMAS, fn: "Giving your opinion", topics: ["Christmas at work"], block: "xmas-1" },
+  { en: "She was left out.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-1" },
+  { en: "They meant well.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-1" },
+  { en: "It's up to you.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-1" },
+  { en: "You can always say no.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-1" },
+  { en: "I'd rather stay at home.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-1" },
+  { en: "The more, the merrier!", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-1" },
+  // xmas-2
+  { en: "I think it's his fault. He's an adult. Nobody made him drink.", lesson: XMAS, fn: "Giving your opinion", topics: ["Christmas at work"], block: "xmas-2" },
+  { en: "Yes, but the company paid for the drinks. For me, they are responsible too.", lesson: XMAS, fn: "Giving your opinion", topics: ["Christmas at work"], block: "xmas-2" },
+  { en: "One or two drinks are fine, but getting drunk with your boss is a bad idea.", lesson: XMAS, fn: "Giving your opinion", topics: ["Christmas at work"], block: "xmas-2" },
+  { en: "He had one too many.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-2" },
+  { en: "He went too far.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-2" },
+  { en: "That's no excuse.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-2" },
+  { en: "It got out of hand.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-2" },
+  { en: "Know your limits.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-2" },
+  { en: "It serves him right.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-2" },
+  // xmas-3
+  { en: "It was only a joke. In my view, losing your job for a photo is too much.", lesson: XMAS, fn: "Giving your opinion", topics: ["Christmas at work"], block: "xmas-3" },
+  { en: "I disagree. A manager has to set a good example, even at a party.", lesson: XMAS, fn: "Giving your opinion", topics: ["Christmas at work"], block: "xmas-3" },
+  { en: "For me, the rule is simple. No photos at the party without permission.", lesson: XMAS, fn: "Giving your opinion", topics: ["Christmas at work"], block: "xmas-3" },
+  { en: "It was just a joke.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-3" },
+  { en: "That crossed the line.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-3" },
+  { en: "A boss should set an example.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-3" },
+  { en: "Think before you post.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-3" },
+  { en: "Better safe than sorry.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-3" },
+  { en: "What happens at the party stays at the party.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-3" },
+  // xmas-4
+  { en: "I think the company was right. A work party is still work, even in a bar.", lesson: XMAS, fn: "Giving your opinion", topics: ["Christmas at work"], block: "xmas-4" },
+  { en: "I'm not so sure. The party was over. What I do after that is my own business.", lesson: XMAS, fn: "Giving your opinion", topics: ["Christmas at work"], block: "xmas-4" },
+  { en: "It depends. If you are with people from work, you have to behave. It's that simple.", lesson: XMAS, fn: "Giving your opinion", topics: ["Christmas at work"], block: "xmas-4" },
+  { en: "Things got ugly.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-4" },
+  { en: "He lost his temper.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-4" },
+  { en: "He had it coming.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-4" },
+  { en: "It's not worth it.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-4" },
+  { en: "It's time to call it a night.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-4" },
+  { en: "I'd have walked away.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-4" },
+  // xmas-5
+  { en: "A promise is a promise. If the boss said it, the boss has to do it.", lesson: XMAS, fn: "Giving your opinion", topics: ["Christmas at work"], block: "xmas-5" },
+  { en: "Come on. People say many things at parties. You can't take them seriously.", lesson: XMAS, fn: "Giving your opinion", topics: ["Christmas at work"], block: "xmas-5" },
+  { en: "In my experience, if it's not in writing, it doesn't count.", lesson: XMAS, fn: "Giving your opinion", topics: ["Christmas at work"], block: "xmas-5" },
+  { en: "A promise is a promise.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-5" },
+  { en: "Talk is cheap.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-5" },
+  { en: "Get it in writing.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-5" },
+  { en: "Keep your word.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-5" },
+  { en: "Easier said than done.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-5" },
+  { en: "I'll believe it when I see it.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-5" },
+  // xmas-6
+  { en: "I love Secret Santa. A funny present makes everyone laugh.", lesson: XMAS, fn: "Giving your opinion", topics: ["Christmas at work"], block: "xmas-6" },
+  { en: "I don't find it funny. A rude present at work can make people feel uncomfortable.", lesson: XMAS, fn: "Giving your opinion", topics: ["Christmas at work"], block: "xmas-6" },
+  { en: "Personally, I think Secret Santa should be optional, with a spending limit.", lesson: XMAS, fn: "Giving your opinion", topics: ["Christmas at work"], block: "xmas-6" },
+  { en: "It's the thought that counts.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-6" },
+  { en: "It was in bad taste.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-6" },
+  { en: "He took it the wrong way.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-6" },
+  { en: "It's just a bit of fun.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-6" },
+  { en: "Play it safe.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-6" },
+  { en: "Stick to the budget.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-6" },
+  // xmas-7
+  { en: "I prefer an activity. You talk to more people and nobody gets drunk.", lesson: XMAS, fn: "Giving your opinion", topics: ["Christmas at work"], block: "xmas-7" },
+  { en: "Not for me. After a hard year, I just want a good dinner and a few drinks.", lesson: XMAS, fn: "Giving your opinion", topics: ["Christmas at work"], block: "xmas-7" },
+  { en: "Why not both? First the escape room, then dinner for the people who want to stay.", lesson: XMAS, fn: "Giving your opinion", topics: ["Christmas at work"], block: "xmas-7" },
+  { en: "It's not my cup of tea.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-7" },
+  { en: "Count me in!", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-7" },
+  { en: "Count me out.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-7" },
+  { en: "Times have changed.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-7" },
+  { en: "Each to their own.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-7" },
+  { en: "It makes a nice change.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-7" },
+  // xmas-8
+  { en: "If your bosses are at the table, it's a company dinner. Full stop.", lesson: XMAS, fn: "Giving your opinion", topics: ["Christmas at work"], block: "xmas-8" },
+  { en: "I see it differently. If the workers book it and pay for it, it's a private dinner.", lesson: XMAS, fn: "Giving your opinion", topics: ["Christmas at work"], block: "xmas-8" },
+  { en: "Either way, the person who books the table is responsible for the group.", lesson: XMAS, fn: "Giving your opinion", topics: ["Christmas at work"], block: "xmas-8" },
+  { en: "Rules are rules.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-8" },
+  { en: "They got caught.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-8" },
+  { en: "Who's in charge?", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-8" },
+  { en: "They should have known better.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-8" },
+  { en: "It's none of their business.", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-8" },
+  { en: "Don't blame me!", lesson: XMAS, fn: "Commenting on the news", topics: ["Christmas at work"], block: "xmas-8" },
+  // xmas-starters
+  { en: "In my opinion,...", lesson: XMAS, fn: "Giving your opinion", topics: ["Christmas at work"], block: "xmas-starters" },
+  { en: "I see your point, but...", lesson: XMAS, fn: "Giving your opinion", topics: ["Christmas at work"], block: "xmas-starters" },
+  { en: "It depends on...", lesson: XMAS, fn: "Giving your opinion", topics: ["Christmas at work"], block: "xmas-starters" },
+  { en: "You should...", lesson: XMAS, fn: "Giving advice", topics: ["Christmas at work"], block: "xmas-starters" },
+  { en: "You shouldn't...", lesson: XMAS, fn: "Giving advice", topics: ["Christmas at work"], block: "xmas-starters" },
+  { en: "It's a good idea to...", lesson: XMAS, fn: "Giving advice", topics: ["Christmas at work"], block: "xmas-starters" },
+  { en: "It's not a bad idea to...", lesson: XMAS, fn: "Giving advice", topics: ["Christmas at work"], block: "xmas-starters" },
+  { en: "Something similar happened to me:...", lesson: XMAS, fn: "Telling your own story", topics: ["Christmas at work"], block: "xmas-starters" },
+  // --- fin The Christmas Party Files ---
 ];
